@@ -1,0 +1,182 @@
+{
+ "version": "r8ddf9c8efc",
+ "built": "2026-12-14 04:42:18",
+ "files": {
+  "./bf-night.jpg": {
+   "h": "824f80d73d045a05",
+   "s": 225046
+  },
+  "./bf-sky.jpg": {
+   "h": "e795a40e965d992e",
+   "s": 339695
+  },
+  "./bf-sunrise.jpg": {
+   "h": "159a36d2f860ce90",
+   "s": 114540
+  },
+  "./dreams-adventure.jpg": {
+   "h": "a642716226957427",
+   "s": 111354
+  },
+  "./dreams-experience.jpg": {
+   "h": "148e68e2d6fcc41b",
+   "s": 127718
+  },
+  "./dreams-home.jpg": {
+   "h": "e56c2ad17de5951c",
+   "s": 129473
+  },
+  "./heart-1-kiss.jpg": {
+   "h": "839fb8b3ee7bf9da",
+   "s": 105991
+  },
+  "./heart-2-dance.jpg": {
+   "h": "738d3c2b2eca828a",
+   "s": 99687
+  },
+  "./heart-3-marry.jpg": {
+   "h": "152fac214701116f",
+   "s": 206837
+  },
+  "./heart-4-flowers.jpg": {
+   "h": "a0d3e5b39b383797",
+   "s": 163688
+  },
+  "./icon-192.png": {
+   "h": "537b27983106071a",
+   "s": 58544
+  },
+  "./icon-512-maskable.png": {
+   "h": "0fa9429c624eecd2",
+   "s": 330697
+  },
+  "./icon-512.png": {
+   "h": "0fa9429c624eecd2",
+   "s": 330697
+  },
+  "./index.html": {
+   "h": "1960f8971774141e",
+   "s": 6738623
+  },
+  "./library-clock.jpg": {
+   "h": "5c803cc7483ca397",
+   "s": 326640
+  },
+  "./library-echo.jpg": {
+   "h": "2314ca319194e8cd",
+   "s": 183820
+  },
+  "./library-room.jpg": {
+   "h": "81fbfc43963c3044",
+   "s": 234266
+  },
+  "./library-stamp.jpg": {
+   "h": "3856c888a9c0abd5",
+   "s": 248882
+  },
+  "./lyrics-v6.json": {
+   "h": "081ea713a167a75d",
+   "s": 2435
+  },
+  "./manifest.json": {
+   "h": "4c1be363ff28a957",
+   "s": 912
+  },
+  "./manifest.webmanifest": {
+   "h": "4c1be363ff28a957",
+   "s": 912
+  },
+  "./painting-lit.jpg": {
+   "h": "5e4005b3827d0eba",
+   "s": 234900
+  },
+  "./paths-home.jpg": {
+   "h": "0059cb7419c9981f",
+   "s": 356318
+  },
+  "./song.mp3": {
+   "h": "2362ad306e2b8361",
+   "s": 736941
+  },
+  "./spare-bigben.jpg": {
+   "h": "86dc7eb7a3bc0610",
+   "s": 228049
+  },
+  "./spare-library.jpg": {
+   "h": "4e58a33a59447d03",
+   "s": 434359
+  },
+  "./spare-nightblue.jpg": {
+   "h": "7472844460226d29",
+   "s": 197143
+  },
+  "./spare-sunleaves.jpg": {
+   "h": "837be054a3f6181a",
+   "s": 157908
+  },
+  "./story-1-stars.jpg": {
+   "h": "70feee90e687bbfa",
+   "s": 305658
+  },
+  "./story-10-hands.jpg": {
+   "h": "690d286f1dce459e",
+   "s": 337217
+  },
+  "./story-2-garden.jpg": {
+   "h": "7d57c30ec58d5c89",
+   "s": 177249
+  },
+  "./story-3-rain.jpg": {
+   "h": "fca77bc4d26bbcca",
+   "s": 383683
+  },
+  "./story-4-sunset.jpg": {
+   "h": "b0f13472ad633179",
+   "s": 211441
+  },
+  "./story-5-field.jpg": {
+   "h": "97d2c27b24e570cc",
+   "s": 216499
+  },
+  "./story-6-worried.jpg": {
+   "h": "403684331008117a",
+   "s": 193514
+  },
+  "./story-7-road.jpg": {
+   "h": "2838eecd7de3c126",
+   "s": 109714
+  },
+  "./story-8-promises.jpg": {
+   "h": "3b204adc0e623cb9",
+   "s": 297385
+  },
+  "./story-9-sunrise.jpg": {
+   "h": "128ded7d6ea5305b",
+   "s": 125626
+  },
+  "./world-colour.jpg": {
+   "h": "bef932833035e1ed",
+   "s": 138231
+  },
+  "./world-season.jpg": {
+   "h": "9f06607ee04dd9ad",
+   "s": 369725
+  },
+  "./worried-care.jpg": {
+   "h": "7fb0b65cac2db604",
+   "s": 44846
+  },
+  "./worried-letter.jpg": {
+   "h": "8153e4596def3e1b",
+   "s": 92738
+  },
+  "./worried-rain.jpg": {
+   "h": "91337402b8c0f672",
+   "s": 214462
+  },
+  "./worried-tea.jpg": {
+   "h": "2796c91ae10d32c7",
+   "s": 120242
+  }
+ }
+}
